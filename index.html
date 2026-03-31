@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Green Leaf Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">The Green Leaf</div>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Visit us</a></li>
+    </ul>
+    <a href="#contact" class="nav-btn">Reserve a table</a>
+  </nav>
+
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1400&q=80" alt="Cafe interior" class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <div class="hero-tag">Farm to table · New Delhi</div>
+      <h1>Fresh food,<br>good vibes,<br>great coffee</h1>
+      <p>Wholesome meals made with locally sourced ingredients, every single day.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn">Reserve a table</a>
+        <a href="#menu" class="btn-ghost">See our menu →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- <section class="menu" id="menu"> 
+    <p class="section-tag">What we serve</p>
+    <h2>Our menu</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=600&q=80" alt="Avocado Toast">
+        <div class="menu-info">
+          <h3>Avocado Toast</h3>
+          <p>Sourdough, smashed avocado, cherry tomatoes, chilli flakes</p>
+          <span class="price">₹280</span>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Buddha Bowl">
+        <div class="menu-info">
+          <h3>Green Buddha Bowl</h3>
+          <p>Quinoa, roasted veggies, hummus, lemon tahini dressing</p>
+          <span class="price">₹320</span>
+        </div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" alt="Cold Brew">
+        <div class="menu-info">
+          <h3>Cold Brew Coffee</h3>
+          <p>Slow-steeped 18 hours, served over ice with oat milk</p>
+          <span class="price">₹180</span>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- <section class="menu" id="menu">
+    <p class="section-tag">What we serve</p>
+    <h2>Our menu</h2>
+    <div class="menu-grid">
+
+      <div class="menu-card" data-dish="avocado">
+        <img src="https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=600&q=80" alt="Avocado Toast">
+        <div class="menu-info">
+          <h3>Avocado Toast</h3>
+          <p>Sourdough, smashed avocado, cherry tomatoes, chilli flakes</p>
+          <span class="price">₹280</span>
+        </div>
+        <div class="dish-popup">
+          <img src="https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=800&q=90" alt="Avocado Toast">
+          <div class="popup-body">
+            <div class="popup-tag">Chef's pick</div>
+            <h3>Avocado Toast</h3>
+            <p>Thick-cut sourdough toasted golden, topped with hand-smashed avocado, halved cherry tomatoes, a squeeze of lemon and a pinch of chilli flakes. Simple. Fresh. Perfect.</p>
+            <div class="popup-meta">
+              <div class="popup-meta-item"><span class="meta-label">Calories</span><span class="meta-val">380 kcal</span></div>
+              <div class="popup-meta-item"><span class="meta-label">Prep time</span><span class="meta-val">8 mins</span></div>
+              <div class="popup-meta-item"><span class="meta-label">Diet</span><span class="meta-val">Vegan</span></div>
+            </div>
+            <div class="popup-price">₹280</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-dish="bowl">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Buddha Bowl">
+        <div class="menu-info">
+          <h3>Green Buddha Bowl</h3>
+          <p>Quinoa, roasted veggies, hummus, lemon tahini dressing</p>
+          <span class="price">₹320</span>
+        </div>
+        <div class="dish-popup">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&q=90" alt="Buddha Bowl">
+          <div class="popup-body">
+            <div class="popup-tag">Most loved</div>
+            <h3>Green Buddha Bowl</h3>
+            <p>A wholesome bowl of fluffy quinoa, oven-roasted seasonal vegetables, creamy hummus and a generous drizzle of our house lemon tahini dressing. Nourishing and delicious.</p>
+            <div class="popup-meta">
+              <div class="popup-meta-item"><span class="meta-label">Calories</span><span class="meta-val">520 kcal</span></div>
+              <div class="popup-meta-item"><span class="meta-label">Prep time</span><span class="meta-val">12 mins</span></div>
+              <div class="popup-meta-item"><span class="meta-label">Diet</span><span class="meta-val">Vegan</span></div>
+            </div>
+            <div class="popup-price">₹320</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-dish="brew">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" alt="Cold Brew">
+        <div class="menu-info">
+          <h3>Cold Brew Coffee</h3>
+          <p>Slow-steeped 18 hours, served over ice with oat milk</p>
+          <span class="price">₹180</span>
+        </div>
+        <div class="dish-popup">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&q=90" alt="Cold Brew">
+          <div class="popup-body">
+            <div class="popup-tag">Customer favourite</div>
+            <h3>Cold Brew Coffee</h3>
+            <p>Single-origin beans steeped in cold water for 18 hours, then served over ice with creamy oat milk. Smooth, rich and never bitter. The best cold brew in Delhi — our customers' words, not ours.</p>
+            <div class="popup-meta">
+              <div class="popup-meta-item"><span class="meta-label">Caffeine</span><span class="meta-val">180mg</span></div>
+              <div class="popup-meta-item"><span class="meta-label">Steep time</span><span class="meta-val">18 hrs</span></div>
+              <div class="popup-meta-item"><span class="meta-label">Diet</span><span class="meta-val">Dairy-free</span></div>
+            </div>
+            <div class="popup-price">₹180</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section> -->
+
+<section class="menu" id="menu">
+  <p class="section-tag">What we serve</p>
+  <h2>Our menu</h2>
+  <div class="menu-grid">
+
+    <div class="menu-card" onclick="openDish('avocado')">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=600&q=80" alt="Avocado Toast">
+      </div>
+      <div class="menu-info">
+        <h3>Avocado Toast</h3>
+        <p>Sourdough, smashed avocado, cherry tomatoes, chilli flakes</p>
+        <span class="price">₹280</span>
+      </div>
+      <div class="card-hover-hint">Tap to explore</div>
+    </div>
+
+    <div class="menu-card" onclick="openDish('bowl')">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Buddha Bowl">
+      </div>
+      <div class="menu-info">
+        <h3>Green Buddha Bowl</h3>
+        <p>Quinoa, roasted veggies, hummus, lemon tahini dressing</p>
+        <span class="price">₹320</span>
+      </div>
+      <div class="card-hover-hint">Tap to explore</div>
+    </div>
+
+    <div class="menu-card" onclick="openDish('brew')">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" alt="Cold Brew">
+      </div>
+      <div class="menu-info">
+        <h3>Cold Brew Coffee</h3>
+        <p>Slow-steeped 18 hours, served over ice with oat milk</p>
+        <span class="price">₹180</span>
+      </div>
+      <div class="card-hover-hint">Tap to explore</div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- DISH OVERLAY -->
+  <div class="dish-overlay" id="dishOverlay" onclick="closeDish(event)">
+    <div class="dish-modal">
+      <button class="close-btn" onclick="closeDish()">✕</button>
+      <div class="modal-left">
+        <img id="modalImg" src="" alt="">
+        <div class="modal-tag-wrap">
+          <span class="modal-tag" id="modalTag"></span>
+        </div>
+      </div>
+      <div class="modal-right">
+        <p class="modal-cuisine" id="modalCuisine"></p>
+        <h2 id="modalName"></h2>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-divider"></div>
+        <div class="modal-meta" id="modalMeta"></div>
+        <div class="modal-divider"></div>
+        <div class="modal-bottom">
+          <div class="modal-price" id="modalPrice"></div>
+          <button class="order-btn">Reserve a table →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="banner">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1400&q=80" alt="Coffee being poured" class="banner-img">
+    <div class="banner-overlay"></div>
+    <div class="banner-text">
+      <h2>Every cup is crafted<br>with intention</h2>
+      <p>Single-origin beans, slow-brewed to perfection.</p>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <p class="section-tag">Happy customers</p>
+    <h2>What people say</h2>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"The buddha bowl is incredible. I come here every single week now."</p>
+        <div class="reviewer">Rohan Verma · Hauz Khas</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Best cold brew in Delhi. The vibe is so calm and the staff are lovely."</p>
+        <div class="reviewer">Simran Kaur · Greater Kailash</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Finally a cafe that uses truly fresh ingredients. You can taste the difference."</p>
+        <div class="reviewer">Arjun Nair · Vasant Kunj</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <p class="section-tag">Come visit</p>
+    <h2>Reserve a table</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="info-block">
+          <span class="info-label">Address</span>
+          <span>23 Shahpur Jat Village, New Delhi</span>
+        </div>
+        <div class="info-block">
+          <span class="info-label">Hours</span>
+          <span>Mon–Fri: 8am – 9pm<br>Weekends: 9am – 10pm</span>
+        </div>
+        <div class="info-block">
+          <span class="info-label">Phone</span>
+          <span>+91 98112 34567</span>
+        </div>
+        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&q=80" alt="Cafe inside" class="contact-photo">
+      </div>
+      <form class="contact-form">
+        <h3>Make a reservation</h3>
+        <input type="text" placeholder="Your name">
+        <input type="tel" placeholder="Phone number">
+        <select>
+          <option>Party size</option>
+          <option>1–2 people</option>
+          <option>3–4 people</option>
+          <option>5+ people</option>
+        </select>
+        <input type="date">
+        <button type="submit">Reserve now</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="logo">The Green Leaf</div>
+      <p>© 2026 The Green Leaf Cafe. All rights reserved.</p>
+    </div>
+  </footer>
+
+<!-- 
+<script>
+    const dishes = {
+      avocado: {
+        name: 'Avocado Toast',
+        cuisine: 'All-day breakfast',
+        tag: "Chef's pick",
+        desc: 'Thick-cut sourdough toasted to a perfect golden crisp, topped with hand-smashed ripe avocado, halved cherry tomatoes, a squeeze of fresh lemon and a generous pinch of chilli flakes. Simple ingredients done right.',
+        img: 'https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=1200&q=90',
+        price: '₹280',
+        meta: [
+          { label: 'Calories', val: '380 kcal' },
+          { label: 'Prep time', val: '8 mins' },
+          { label: 'Diet', val: 'Vegan' },
+          { label: 'Allergens', val: 'Gluten' },
+          { label: 'Best with', val: 'Cold brew' },
+          { label: 'Spice', val: 'Mild' }
+        ]
+      },
+      bowl: {
+        name: 'Green Buddha Bowl',
+        cuisine: 'Wholesome mains',
+        tag: 'Most loved',
+        desc: 'A nourishing bowl of fluffy quinoa, oven-roasted seasonal vegetables charred to perfection, a generous scoop of creamy hummus and a drizzle of our house lemon tahini dressing. Filling, fresh and beautiful.',
+        img: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&q=90',
+        price: '₹320',
+        meta: [
+          { label: 'Calories', val: '520 kcal' },
+          { label: 'Prep time', val: '12 mins' },
+          { label: 'Diet', val: 'Vegan' },
+          { label: 'Allergens', val: 'Sesame' },
+          { label: 'Best with', val: 'Lemon water' },
+          { label: 'Spice', val: 'None' }
+        ]
+      },
+      brew: {
+        name: 'Cold Brew Coffee',
+        cuisine: 'Drinks & beverages',
+        tag: 'Customer favourite',
+        desc: 'Single-origin Ethiopian beans steeped in cold filtered water for a full 18 hours, then served over ice with smooth oat milk. The result is a rich, naturally sweet coffee with zero bitterness. The best cold brew in Delhi — our regulars\' words, not ours.',
+        img: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=1200&q=90',
+        price: '₹180',
+        meta: [
+          { label: 'Caffeine', val: '180mg' },
+          { label: 'Steep time', val: '18 hrs' },
+          { label: 'Diet', val: 'Dairy-free' },
+          { label: 'Origin', val: 'Ethiopia' },
+          { label: 'Best with', val: 'Avocado toast' },
+          { label: 'Temp', val: 'Ice cold' }
+        ]
+      }
+    };
+
+    function openDish(id) {
+      const d = dishes[id];
+      document.getElementById('modalImg').src = d.img;
+      document.getElementById('modalImg').alt = d.name;
+      document.getElementById('modalTag').textContent = d.tag;
+      document.getElementById('modalName').textContent = d.name;
+      document.getElementById('modalCuisine').textContent = d.cuisine;
+      document.getElementById('modalDesc').textContent = d.desc;
+      document.getElementById('modalPrice').textContent = d.price;
+      document.getElementById('modalMeta').innerHTML = d.meta
+        .map(m => `<div class="modal-meta-item"><span class="mlabel">${m.label}</span><span class="mval">${m.val}</span></div>`)
+        .join('');
+      document.getElementById('dishOverlay').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDish(e) {
+      if (e && e.target !== document.getElementById('dishOverlay') && !e.target.classList.contains('close-btn')) return;
+      document.getElementById('dishOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeDish({ target: document.getElementById('dishOverlay') });
+    });
+  </script> -->
+
+  <script>
+  /* ── DISH DATA ── */
+  const dishes = {
+    avocado: {
+      name: 'Avocado Toast',
+      cuisine: 'All-day breakfast',
+      tag: "Chef's pick",
+      desc: 'Thick-cut sourdough toasted golden, topped with hand-smashed ripe avocado, halved cherry tomatoes, a squeeze of fresh lemon and a generous pinch of chilli flakes. Simple ingredients done beautifully right.',
+      img: 'https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=1200&q=90',
+      price: '₹280',
+      meta: [
+        { label: 'Calories', val: '380 kcal' },
+        { label: 'Prep time', val: '8 mins' },
+        { label: 'Diet', val: 'Vegan' },
+        { label: 'Allergens', val: 'Gluten' },
+        { label: 'Best with', val: 'Cold brew' },
+        { label: 'Spice', val: 'Mild' }
+      ]
+    },
+    bowl: {
+      name: 'Green Buddha Bowl',
+      cuisine: 'Wholesome mains',
+      tag: 'Most loved',
+      desc: 'A nourishing bowl of fluffy quinoa, oven-roasted seasonal vegetables charred to perfection, creamy hummus and a drizzle of our house lemon tahini dressing. Filling, fresh and beautiful.',
+      img: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&q=90',
+      price: '₹320',
+      meta: [
+        { label: 'Calories', val: '520 kcal' },
+        { label: 'Prep time', val: '12 mins' },
+        { label: 'Diet', val: 'Vegan' },
+        { label: 'Allergens', val: 'Sesame' },
+        { label: 'Best with', val: 'Lemon water' },
+        { label: 'Spice', val: 'None' }
+      ]
+    },
+    brew: {
+      name: 'Cold Brew Coffee',
+      cuisine: 'Drinks & beverages',
+      tag: 'Customer favourite',
+      desc: "Single-origin Ethiopian beans steeped cold for 18 hours, served over ice with creamy oat milk. Rich, smooth and never bitter. Our regulars' words: best cold brew in Delhi.",
+      img: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=1200&q=90',
+      price: '₹180',
+      meta: [
+        { label: 'Caffeine', val: '180mg' },
+        { label: 'Steep time', val: '18 hrs' },
+        { label: 'Diet', val: 'Dairy-free' },
+        { label: 'Origin', val: 'Ethiopia' },
+        { label: 'Best with', val: 'Avocado toast' },
+        { label: 'Temp', val: 'Ice cold' }
+      ]
+    }
+  };
+
+  function openDish(id) {
+    const d = dishes[id];
+    document.getElementById('modalImg').src = d.img;
+    document.getElementById('modalTag').textContent = d.tag;
+    document.getElementById('modalName').textContent = d.name;
+    document.getElementById('modalCuisine').textContent = d.cuisine;
+    document.getElementById('modalDesc').textContent = d.desc;
+    document.getElementById('modalPrice').textContent = d.price;
+    document.getElementById('modalMeta').innerHTML = d.meta
+      .map(m => `<div class="modal-meta-item"><span class="mlabel">${m.label}</span><span class="mval">${m.val}</span></div>`)
+      .join('');
+    document.getElementById('dishOverlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDish(e) {
+    if (e && e.target !== document.getElementById('dishOverlay') && !e.target.classList.contains('close-btn')) return;
+    document.getElementById('dishOverlay').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      document.getElementById('dishOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  });
+
+  /* ── SCROLL PROGRESS BAR ── */
+  const progressBar = document.createElement('div');
+  progressBar.className = 'scroll-progress';
+  document.body.prepend(progressBar);
+
+  /* ── BACK TO TOP BUTTON ── */
+  const backBtn = document.createElement('button');
+  backBtn.className = 'back-to-top';
+  backBtn.innerHTML = '↑';
+  backBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+  document.body.appendChild(backBtn);
+
+  /* ── STATS BAR — inject after hero ── */
+  const statsHTML = `
+    <div class="stats-bar" id="statsBar">
+      <div class="stat-item">
+        <div class="stat-number" data-target="4800">0</div>
+        <div class="stat-label">Happy customers</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="12">0</div>
+        <div class="stat-label">Menu items</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="5">0</div>
+        <div class="stat-label">Years open</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="100">0</div>
+        <div class="stat-label">% Fresh ingredients</div>
+      </div>
+    </div>`;
+  document.querySelector('.hero').insertAdjacentHTML('afterend', statsHTML);
+
+  /* ── ADD REVEAL CLASSES TO SECTIONS ── */
+  document.querySelectorAll('.section-tag').forEach(el => el.classList.add('reveal'));
+  document.querySelectorAll('.menu h2, .reviews h2, .contact h2').forEach(el => el.classList.add('reveal'));
+  document.querySelectorAll('.menu-card').forEach((el, i) => {
+    el.classList.add('reveal');
+    el.classList.add(`reveal-delay-${i + 1}`);
+  });
+  document.querySelectorAll('.review-card').forEach((el, i) => {
+    el.classList.add('reveal');
+    el.classList.add(`reveal-delay-${i + 1}`);
+  });
+  document.querySelector('.contact-info').classList.add('reveal-left');
+  document.querySelector('.contact-form').classList.add('reveal-right');
+  document.querySelector('.banner-text').classList.add('reveal-scale');
+
+  /* ── INTERSECTION OBSERVER — triggers .visible ── */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => {
+    observer.observe(el);
+  });
+
+  /* ── STATS COUNTER ANIMATION ── */
+  function animateCounter(el, target, duration = 1800) {
+    let start = 0;
+    const step = (timestamp) => {
+      if (!start) start = timestamp;
+      const progress = Math.min((timestamp - start) / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.floor(ease * target).toLocaleString();
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target.toLocaleString();
+    };
+    requestAnimationFrame(step);
+  }
+
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        entry.target.querySelectorAll('[data-target]').forEach(counter => {
+          animateCounter(counter, parseInt(counter.dataset.target));
+        });
+        statsObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  const statsBar = document.getElementById('statsBar');
+  if (statsBar) statsObserver.observe(statsBar);
+
+  /* ── SCROLL HANDLER ── */
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.body.scrollHeight - window.innerHeight;
+    const scrollPercent = (scrollTop / docHeight) * 100;
+
+    // Progress bar
+    progressBar.style.width = scrollPercent + '%';
+
+    // Navbar shrink
+    document.querySelector('.navbar').classList.toggle('scrolled', scrollTop > 60);
+
+    // Back to top
+    backBtn.classList.toggle('visible', scrollTop > 400);
+
+    // Hero parallax
+    const heroBg = document.querySelector('.hero-bg');
+    if (heroBg) heroBg.style.transform = `translateY(${scrollTop * 0.35}px)`;
+
+    // Banner parallax
+    const bannerImg = document.querySelector('.banner-img');
+    if (bannerImg) {
+      const bannerTop = document.querySelector('.banner').offsetTop;
+      const offset = (scrollTop - bannerTop) * 0.25;
+      bannerImg.style.transform = `translateY(${offset}px) scale(1.15)`;
+    }
+  });
+
+  /* ── MENU PHOTO SLIDE-IN ── */
+  const photoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const cards = document.querySelectorAll('.menu-card');
+        cards.forEach((card, i) => {
+          setTimeout(() => {
+            card.classList.add('photo-visible');
+          }, i * 250);
+        });
+        photoObserver.disconnect();
+      }
+    });
+  }, { threshold: 0.2 });
+
+  const menuSection = document.querySelector('.menu');
+  if (menuSection) photoObserver.observe(menuSection);
+
+</script>
+
+</body>
+</html>
