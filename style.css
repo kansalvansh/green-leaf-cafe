@@ -829,3 +829,154 @@ footer {
   background: #155228;
   transform: translateY(-2px);
 }
+
+/* ============================================
+   MOBILE — portrait phone fixes
+   ============================================ */
+
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    padding: 14px 20px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-btn {
+    padding: 9px 16px;
+    font-size: 13px;
+  }
+
+  /* HERO */
+  .hero {
+    height: 100svh;
+    padding: 0 24px;
+    align-items: flex-start;
+    padding-top: 80px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .btn-ghost {
+    color: rgba(255,255,255,0.8);
+  }
+
+  /* STATS BAR */
+  .stats-bar {
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 20px;
+    text-align: center;
+  }
+
+  /* SECTION HEADINGS */
+  .menu h2,
+  .reviews h2,
+  .contact h2 {
+    font-size: 26px;
+    margin-bottom: 28px;
+  }
+
+  /* MENU */
+  .menu {
+    padding: 56px 20px;
+  }
+
+  .menu-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .menu-card {
+    width: 100%;
+  }
+
+  /* BANNER */
+  .banner {
+    height: 300px;
+  }
+
+  .banner-text h2 {
+    font-size: 28px;
+  }
+
+  /* REVIEWS */
+  .reviews {
+    padding: 56px 20px;
+  }
+
+  .reviews-grid {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* CONTACT */
+  .contact {
+    padding: 56px 20px;
+  }
+
+  .contact-grid {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .contact-form {
+    padding: 24px 20px;
+  }
+
+  /* DISH MODAL */
+  .dish-modal {
+    flex-direction: column;
+    max-height: 92vh;
+    border-radius: 16px;
+    overflow-y: auto;
+  }
+
+  .modal-left {
+    min-height: 220px;
+    flex: none;
+  }
+
+  .modal-right {
+    padding: 24px 20px;
+    flex: none;
+  }
+
+  .modal-right h2 {
+    font-size: 22px;
+  }
+
+  .modal-price {
+    font-size: 26px;
+  }
+
+  .modal-meta {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 24px 20px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
